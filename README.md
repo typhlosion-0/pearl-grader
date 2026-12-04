@@ -19,7 +19,7 @@ Prerequisites: MATLAB R2026a or later, with the Image Processing Toolbox install
 
 Classifications of pearls depend on numerical thresholds in image processing. Some thresholds are from the World Jewellery Confederation Pearl Guide (CIBJO, 2021), and some are my own choices based on the categories set out by this guide.
 
-#### Shape
+### Shape
 
 | Quality       | Definition                                                       | Reasoning                                                        |
 | ------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------- |
@@ -29,9 +29,9 @@ Classifications of pearls depend on numerical thresholds in image processing. So
 | Baroque       | Solidity < 0.96                                                  | Other shapes have defined solidity >= 0.97                       |
 
 Where:
-solidity = area of pearl's visible surface / area of its convex hull
+$$\text{solidity} = \frac{\text{area of the pearl's visible surface}}{\text{area of its convex hull}}$$
 
-#### Lustre
+### Lustre
 
 | Quality | Threshold  | Reasoning |
 | ---------------| ------------- | ------------- |
@@ -43,9 +43,9 @@ solidity = area of pearl's visible surface / area of its convex hull
 
 Good vs excellent depends on sharpness in the World Jewellery Confederation Pearl Guide (CIBJO, 2021). It describes good lustre as being bright but with limited sharpness. Excellent lustre is described as having sharp, mirror-like reflections.
 
-Where
-
-H =
+Where:
+$$\text{reflection strength} = \frac{A}{100 - L^*_{\text{body}}}$$
+$A$ is the height of the reflection above the surrounding pearl surface in L\* units, $L^*_{\text{body}}$ is the typical lightness of the pearl's body, and $100$ is the lightness of pure white.
 
 sharpness =
 
