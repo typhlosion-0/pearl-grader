@@ -30,7 +30,7 @@ Classifications of pearls depend on numerical thresholds in image processing. So
 
 Where:
 
-$$\text{solidity} = \frac{\text{area of the pearl's visible surface}}{\text{area of its convex hull}}$$
+$$\text{Solidity} = \frac{\text{Area of the pearl's visible surface}}{\text{Area of its convex hull}}$$
 
 ### Lustre
 
@@ -46,11 +46,11 @@ Good vs excellent depends on sharpness in the World Jewellery Confederation Pear
 
 Where:
 
-$$\text{reflection strength} = \frac{A}{100 - L^*_{\text{body}}}$$
+$$\text{Reflection strength} = \frac{A}{100 - L^*_{\text{body}}}$$
 
 $A$ is the height of the reflection above the surrounding pearl surface in L\* units, $L^*_{\text{body}}$ is the typical lightness of the pearl's body, and $100$ is the lightness of pure white.
 
-$$\text{sharpness} = \frac{\text{reflection height} \, / \, \text{brightness gradient at reflection's edge}}{\text{pearl diameter}}$$
+$$\text{sharpness} = \frac{\text{Reflection height}}{\text{Brightness gradient at reflection's edge}}$$
 
 ### Surface quality (blemish percentages)
 
@@ -67,7 +67,7 @@ The CIBJO colour palette provides 31 named pearl colours. When the uploaded pear
 
 Where:
 
-$$\text{colour difference} = = \sqrt{(\text{difference in lightness})^2 + (\text{difference in green–red})^2 + (\text{difference in blue–yellow})^2}$$
+$$\text{Colour difference} = = \sqrt{(\text{Difference in lightness})^2 + (\text{Difference in green–red})^2 + (\text{Difference in blue–yellow})^2}$$
 
 ## Synthetic Images
 
@@ -119,7 +119,9 @@ AI model Claude Opus 5.5 was used to assist in writing code and used for trouble
 
 ## Reference List
 
-CIBJO Pearl Commission. (2021). CIBJO guide for classifying natural pearls and cultured pearls. The World Jewellery Confederation (CIBJO). https://cibjo.org/wp-content/uploads/2022/08/CIBJO-Guide-for-Classifying-Natural-Pearls-and-Cultured-Pearls.pdf
+CIBJO Pearl Commission. (2021). [*CIBJO guide for classifying natural pearls and cultured pearls*](https://cibjo.org/wp-content/uploads/2022/08/CIBJO-Guide-for-Classifying-Natural-Pearls-and-Cultured-Pearls.pdf). The World Jewellery Confederation (CIBJO).
+
+"Various pearls" by MASAYUKI KATO, licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Various_pearls.jpg).
 
 ## Acknowledgements
 
