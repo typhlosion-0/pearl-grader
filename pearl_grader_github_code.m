@@ -30,15 +30,7 @@
 %                Program struggles with pearls metalworked into jewellery;
 %                Tinted shadows and shadows obscuring object edges change results;
 %                Program is highly sensitive to multiple light sources in same frame.
-% SOURCES / AI:  AI: Claude Opus 5.5.
-%                CIBJO Pearl Commission. (2021). CIBJO guide for classifying natural pearls and cultured pearls. The World Jewellery Confederation (CIBJO). https://cibjo.org/wp-content/uploads/2022/08/CIBJO-Guide-for-Classifying-Natural-Pearls-and-Cultured-Pearls.pdf
-%                Herbert F. Johnson Museum of Art, Cornell University. (n.d.). Natural abalone pearl [Object 47930, The Edward Arthur Metzger Gemstone Collection]. Retrieved December 4, 2026, from https://emuseum.cornell.edu/objects/47930/natural-abalone-pearl
-%                Herbert F. Johnson Museum of Art, Cornell University. (n.d.). Melo pearl [Object 47926, The Edward Arthur Metzger Gemstone Collection]. Retrieved December 4, 2026, from https://emuseum.cornell.edu/objects/47926/melo-pearl
-%                Herbert F. Johnson Museum of Art, Cornell University. (n.d.). Natural lion's paw scallop pearl [Object 47936, The Edward Arthur Metzger Gemstone Collection]. Retrieved December 4, 2026, from https://emuseum.cornell.edu/objects/47936/natural-lions-paw-scallop-pearl
-%                Herbert F. Johnson Museum of Art, Cornell University. (n.d.). Natural Pacific clam pearl [Object 47935, The Edward Arthur Metzger Gemstone Collection]. Retrieved December 4, 2026, from https://emuseum.cornell.edu/objects/47935/natural-pacific-clam-pearl
-%                Herbert F. Johnson Museum of Art, Cornell University. (n.d.). Rosebud baroque American freshwater pearl [Object 47932, The Edward Arthur Metzger Gemstone Collection]. Retrieved December 4, 2026, from https://emuseum.cornell.edu/objects/47932/rosebud-baroque-american-freshwater-pearl
-%                National Museums Scotland. (n.d.). The Abernethy Pearl [Catalogue story, text by R. Walcott; photographs by D. McGlynn]. Retrieved December 4, 2026, from https://www.nms.ac.uk/discover-catalogue/abernethy-pearl
-%                Smithsonian Institution, National Museum of Natural History, Department of Mineral Sciences. (n.d.). Pearl [Collection record nmnhmineralsciences_10209992]. Retrieved December 4, 2026, from https://www.si.edu/object/pearl:nmnhmineralsciences_10209992
+%                AI:  AI: Claude Opus 5.5.
 % MODIFICATION HISTORY:
 %       2026-11-24   First version.
 %       2026-11-27   Mirror images split off at the neck using watershed; reflections no longer counted as blemishes; blemish slider removed.
