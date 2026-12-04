@@ -29,6 +29,7 @@ Classifications of pearls depend on numerical thresholds in image processing. So
 | Baroque       | Solidity < 0.96                                                  | Other shapes have defined solidity >= 0.97                       |
 
 Where:
+
 $$\text{solidity} = \frac{\text{area of the pearl's visible surface}}{\text{area of its convex hull}}$$
 
 ### Lustre
@@ -44,12 +45,14 @@ $$\text{solidity} = \frac{\text{area of the pearl's visible surface}}{\text{area
 Good vs excellent depends on sharpness in the World Jewellery Confederation Pearl Guide (CIBJO, 2021). It describes good lustre as being bright but with limited sharpness. Excellent lustre is described as having sharp, mirror-like reflections.
 
 Where:
+
 $$\text{reflection strength} = \frac{A}{100 - L^*_{\text{body}}}$$
+
 $A$ is the height of the reflection above the surrounding pearl surface in L\* units, $L^*_{\text{body}}$ is the typical lightness of the pearl's body, and $100$ is the lightness of pure white.
 
-sharpness =
+$$\text{sharpness} = \frac{\text{reflection height} \, / \, \text{brightness gradient at reflection's edge}}{\text{pearl diameter}}$$
 
-#### Surface quality (blemish percentages)
+### Surface quality (blemish percentages)
 
 | Quality | Threshold  | Reasoning |
 | ---------------| ------------- | ------------- |
@@ -58,13 +61,13 @@ sharpness =
 | Moderately blemished | Blemishes are < 2% and < 5% of total surface area | Design choice based on synthetic images and CIBJO categories |
 | Heavily blemished | Blemishes are >= 5% of total surface area | Design choice based on synthetic images and CIBJO categories |
 
-#### Colour
+### Colour
 
 The CIBJO colour palette provides 31 named pearl colours. When the uploaded pearl image is > 10 colour units away from the closest CIBJO colour, the program designates a generic colour name to it.
 
 Where:
 
-
+$$\text{colour difference} = = \sqrt{(\text{difference in lightness})^2 + (\text{difference in green–red})^2 + (\text{difference in blue–yellow})^2}$$
 
 ## Synthetic Images
 
