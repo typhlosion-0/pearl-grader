@@ -15,6 +15,57 @@ Prerequisites: MATLAB R2026a or later, with the Image Processing Toolbox install
 4.	If needed, adjust the Detection Threshold in the ‘Advanced’ box in the bottom-right corner. It is only required if the green line around the pearl does not appear to fit the pearl outline properly.
 5.	Read the results displayed in the ‘Grade card’, and check for any warnings. Assess the outline, blemishes, and reflection denoted by the legend. Click the ‘Save results’ button to obtain an annotated PNG and a CVS file with the grade card.
 
+## Category Definitions and Design Choices
+
+Classifications of pearls depend on numerical thresholds in image processing. Some thresholds are from the World Jewellery Confederation Pearl Guide (CIBJO, 2021), and some are my own choices based on the categories set out by this guide.
+
+#### Shape
+
+| Quality       | Definition                                                       | Reasoning                                                        |
+| ------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------- |
+| Round         | Difference between smallest and largest diameter <= 5%           | Based on World Jewellery Confederation Pearl Guide (CIBJO, 2021) |
+| Partial round | Difference between smallest and largest diameter <= 15% and > 6% | Middle point between round and oval                              |
+| Drop          | One edge is narrower than the opposite edge by > 0.15%           | To differentiate between drop shapes and symmetrical ovals       |
+| Baroque       | Solidity < 0.96                                                  | Other shapes have defined solidity >= 0.97                       |
+
+Where:
+solidity = area of pearl's visible surface / area of its convex hull
+
+#### Lustre
+
+| Quality | Threshold  | Reasoning |
+| ---------------| ------------- | ------------- |
+| Dull | Reflection strength <= 0.15 | Design choice based on synthetic images and CIBJO categories |
+| Fair | Reflection strength is > 0.15 and < 0.45 | Design choice based on synthetic images and CIBJO categories |
+| Good | Reflection strength <= 0.45, and sharpness <= 0.05 | Design choice based on synthetic images and CIBJO categories |
+| Excellent | Reflection strength <= 0.45, and sharpness > 0.05 | Design choice based on synthetic images and CIBJO categories |
+| What counts as a blemish? | When the change between neighbouring pixels is >= 8 lightness units | To avoid classifying the natural nacre texture and any JPEG noise as blemishes. |
+
+Good vs excellent depends on sharpness in the World Jewellery Confederation Pearl Guide (CIBJO, 2021). It describes good lustre as being bright but with limited sharpness. Excellent lustre is described as having sharp, mirror-like reflections.
+
+Where
+
+H =
+
+sharpness =
+
+#### Surface quality (blemish percentages)
+
+| Quality | Threshold  | Reasoning |
+| ---------------| ------------- | ------------- |
+| Clean | Blemishes are < 0.5% of total surface area | Design choice based on synthetic images and CIBJO categories |
+| Lightly blemished | Blemishes are > 0.5% and < 2% of total surface area | Design choice based on synthetic images and CIBJO categories |
+| Moderately blemished | Blemishes are < 2% and < 5% of total surface area | Design choice based on synthetic images and CIBJO categories |
+| Heavily blemished | Blemishes are >= 5% of total surface area | Design choice based on synthetic images and CIBJO categories |
+
+#### Colour
+
+The CIBJO colour palette provides 31 named pearl colours. When the uploaded pearl image is > 10 colour units away from the closest CIBJO colour, the program designates a generic colour name to it.
+
+Where:
+
+
+
 ## Synthetic Images
 
 Synthetic test images are provided under the folder synthetic-test-images.
@@ -53,11 +104,11 @@ Below is a list of which synthetic images can be used to illustrate the detectio
 
 ## Limitations
 
-* Only 1 side assessed, but grade requires using both hemispheres – the other side of the pearl may present differing surface qualities of blemishes, colours, and lustres.
-* Low contrast between the pearl and the background – when dark pearls on dark backgrounds, or light pearls on light backgrounds were used, the program struggled to detect the pearl outline and consequently calculate shape and sphericity.
-* Pearls metal-worked into jewellery – while the program detected the main pearl when several specimens were included in the same frame, it struggled to ignore gold settings and chains, commonly used in pearl jewellery.
-* Shadows obscuring pearl edge, especially tinted shadows – when shadows obscured the boundary between the pearl and the surface it was placed on, the program struggled to detect the outline accurately.
-* Lighting sensitivity – detecting an accurate lustre requires a singular light source to be illuminating the frame. Under soft, diffuse lighting, every pearl is deemed dull.
+* **Only 1 side assessed, but grade requires using both hemispheres** – the other side of the pearl may present differing surface qualities of blemishes, colours, and lustres.
+* **Low contrast between the pearl and the background** – when dark pearls on dark backgrounds, or light pearls on light backgrounds were used, the program struggled to detect the pearl outline and consequently calculate shape and sphericity.
+* **Pearls metal-worked into jewellery** – while the program detected the main pearl when several specimens were included in the same frame, it struggled to ignore gold settings and chains, commonly used in pearl jewellery.
+* **Shadows obscuring pearl edge, especially tinted shadows** – when shadows obscured the boundary between the pearl and the surface it was placed on, the program struggled to detect the outline accurately.
+* **Lighting sensitivity** – detecting an accurate lustre requires a singular light source to be illuminating the frame. Under soft, diffuse lighting, every pearl is deemed dull.
 
 ## AI use
 
