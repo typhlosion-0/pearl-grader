@@ -1,8 +1,5 @@
 # pearl-grader
 
-# Acknowledgements
-
-This project has been completed as part of my coursework (2026/27) at the University of Coimbra.
 
 # Aim and Audience
 
@@ -38,8 +35,12 @@ AI model Claude Opus 5.5 was used to assist in writing code and for troubleshoot
 
 CIBJO Pearl Commission. (2021). CIBJO guide for classifying natural pearls and cultured pearls. The World Jewellery Confederation (CIBJO). https://cibjo.org/wp-content/uploads/2022/08/CIBJO-Guide-for-Classifying-Natural-Pearls-and-Cultured-Pearls.pdf
 
+# Acknowledgements
+
+This project has been completed as part of my coursework (2026/27) at the University of Coimbra.
+
 # Contact Details
 
 Email: ishitachn@gmail.com
 
-Project link:
+Project link: https://github.com/typhlosion-0/pearl-grader
