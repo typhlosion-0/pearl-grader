@@ -1,5 +1,8 @@
 # pearl-grader
 
+<img width="2389" height="300" alt="pearl_banner" src="https://github.com/user-attachments/assets/5b75e02d-d8cc-43b3-adda-2084bcedfcbc" />
+
+*Banner adapted from "Various pearls" by Masayuki Kato, licensed under [CC BY-SA 3.0] via Wikimedia Commons.*
 
 ## Aim and Target Audience
 
@@ -10,10 +13,29 @@ This program is intended for gemologists and geologists tasked with grading pear
 Prerequisites: MATLAB R2026a or later, with the Image Processing Toolbox installed.
 
 1.	Click the ‘Load photo’ button in the top-left corner and select a PNG, JPEG, TIFF or BMP file to upload. The image should be of a singular pearl with no other objects in frame. There should be a plain, dark background for white/light pearls and a plain, light background for black pearls.
-2.	Tick the qualities to be evaluated in the ‘Factors’ box in the bottom-left corner. Minimum 1, maximum 4 ticks. Any combination of factors can be assessed at once.
+<p align="center">
+<img width="127" height="55" alt="load_image" src="https://github.com/user-attachments/assets/ea356d25-24b9-406e-9f7a-40a350af919e" />
+</p>
+
+2. Tick the qualities to be evaluated in the ‘Factors’ box in the bottom-left corner. Minimum 1, maximum 4 ticks. Any combination of factors can be assessed at once.
+<p align="center">
+<img width="483" height="163" alt="evaluate" src="https://github.com/user-attachments/assets/79257271-ce65-4e61-b7ef-e45e73f7253a" />
+</p>
+
 3.	Click the ‘Go’ button in the top-left corner.
+<p align="center">
+<img width="94" height="50" alt="go" src="https://github.com/user-attachments/assets/3c5cb7f4-07f6-4c55-ae39-eeb6af705beb" />
+</p>
+
 4.	If needed, adjust the Detection Threshold in the ‘Advanced’ box in the bottom-right corner. It is only required if the green line around the pearl does not appear to fit the pearl outline properly.
+<p align="center">
+<img width="762" height="156" alt="detection" src="https://github.com/user-attachments/assets/628f1ee9-cc1d-4135-8f1d-9100918c515c" />
+</p>
+
 5.	Read the results displayed in the ‘Grade card’, and check for any warnings. Assess the outline, blemishes, and reflection denoted by the legend. Click the ‘Save results’ button to obtain an annotated PNG and a CVS file with the grade card.
+<p align="center">
+<img width="1241" height="775" alt="example" src="https://github.com/user-attachments/assets/7eb27266-2d9c-48a6-b1a4-49c83dff56cb" />
+</p>
 
 ## Category Definitions and Design Choices
 
@@ -75,31 +97,31 @@ Synthetic test images are provided under the folder synthetic-test-images.
 
 Below is a list of which synthetic images can be used to illustrate the detection of which quality using the program: 
 
-* Surface quality (B1 to B4)
+* **Surface quality** (B1 to B4)
     - Clean blemished
     - Lightly blemished
     - Moderately blemished
     - Heavily blemished
-* Colour (C1 to C5)
+* **Colour** (C1 to C5)
     - Cream
     - Golden
     - Light Brown
     - Pink
     - Silver
-* Lustre (L1 to L4)
+* **Lustre** (L1 to L4)
     - Excellent
     - Good
     - Fair
     - Dull
-* Shape (S1 to S5)
+* **Shape** (S1 to S5)
     - Round
     - Partial-round
     - Oval
     - Drop
     - Baroque
-* Orientation (O1)
+* **Orientation** (O1)
     - Oval pearl rotated 35 degrees
-* Colour correction (CC1, CC2, NCC1, NCC2)
+* **Colour correction** (CC1, CC2, NCC1, NCC2)
     - Dark pearl on a colour corrected light background
     - Gold pearl on a colour corrected golden background
     - Warm light pearl on a black background, no colour correction needed
@@ -119,9 +141,9 @@ AI model Claude Opus 5.5 was used to assist in writing code and used for trouble
 
 ## Reference List
 
-CIBJO Pearl Commission. (2021). [*CIBJO guide for classifying natural pearls and cultured pearls*](https://cibjo.org/wp-content/uploads/2022/08/CIBJO-Guide-for-Classifying-Natural-Pearls-and-Cultured-Pearls.pdf). The World Jewellery Confederation (CIBJO).
+CIBJO Pearl Commission. (2021). *CIBJO guide for classifying natural pearls and cultured pearls*. The World Jewellery Confederation (CIBJO). <https://cibjo.org/wp-content/uploads/2022/08/CIBJO-Guide-for-Classifying-Natural-Pearls-and-Cultured-Pearls.pdf>
 
-"Various pearls" by MASAYUKI KATO, licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Various_pearls.jpg).
+"Various pearls" by Masayuki Kato, licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Various_pearls.jpg).
 
 ## Acknowledgements
 
