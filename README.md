@@ -45,7 +45,7 @@ Classifications of pearls depend on numerical thresholds in image processing. So
 
 | Quality       | Definition                                                       | Reasoning                                                        |
 | ------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------- |
-| Round         | Difference between smallest and largest diameter <= 5%           | Based on World Jewellery Confederation Pearl Guide (CIBJO, 2021) |
+| Round         | Difference between smallest and largest diameter $ \leq 5% $   | Based on World Jewellery Confederation Pearl Guide (CIBJO, 2021) |
 | Partial round | Difference between smallest and largest diameter <= 15% and > 6% | Middle point between round and oval                              |
 | Drop          | One edge is narrower than the opposite edge by > 0.15%           | To differentiate between drop shapes and symmetrical ovals       |
 | Baroque       | Solidity < 0.96                                                  | Other shapes have defined solidity >= 0.97                       |
