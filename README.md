@@ -45,8 +45,8 @@ Classifications of pearls depend on numerical thresholds in image processing. So
 
 | Quality       | Definition                                                       | Reasoning                                                        |
 | ------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------- |
-| Round         | Difference between smallest and largest diameter $ \leq 5% $   | Based on World Jewellery Confederation Pearl Guide (CIBJO, 2021) |
-| Partial round | Difference between smallest and largest diameter <= 15% and > 6% | Middle point between round and oval                              |
+| Round         | Difference between smallest and largest diameter ≤ 5%    | Based on World Jewellery Confederation Pearl Guide (CIBJO, 2021) |
+| Partial round | Difference between smallest and largest diameter ≤ 15% and > 6% | Middle point between round and oval                              |
 | Drop          | One edge is narrower than the opposite edge by > 0.15%           | To differentiate between drop shapes and symmetrical ovals       |
 | Baroque       | Solidity < 0.96                                                  | Other shapes have defined solidity >= 0.97                       |
 
@@ -58,13 +58,13 @@ $$\text{Solidity} = \frac{\text{Area of the pearl's visible surface}}{\text{Area
 
 | Quality | Threshold  | Reasoning |
 | ---------------| ------------- | ------------- |
-| Dull | Reflection strength <= 0.15 | Design choice based on synthetic images and CIBJO categories |
+| Dull | Reflection strength ≤ 0.15 | Design choice based on synthetic images and CIBJO categories |
 | Fair | Reflection strength is > 0.15 and < 0.45 | Design choice based on synthetic images and CIBJO categories |
-| Good | Reflection strength <= 0.45, and sharpness <= 0.05 | Design choice based on synthetic images and CIBJO categories |
-| Excellent | Reflection strength <= 0.45, and sharpness > 0.05 | Design choice based on synthetic images and CIBJO categories |
-| What counts as a blemish? | When the change between neighbouring pixels is >= 8 lightness units | To avoid classifying the natural nacre texture and any JPEG noise as blemishes. |
+| Good | Reflection strength ≤ 0.45, and sharpness ≤ 0.05 | Design choice based on synthetic images and CIBJO categories |
+| Excellent | Reflection strength ≤ 0.45, and sharpness > 0.05 | Design choice based on synthetic images and CIBJO categories |
+| What counts as a blemish? | When the change between neighbouring pixels is ≥ 8 lightness units | To avoid classifying the natural nacre texture and any JPEG noise as blemishes. |
 
-Good vs excellent depends on sharpness in the World Jewellery Confederation Pearl Guide (CIBJO, 2021). It describes good lustre as being bright but with limited sharpness. Excellent lustre is described as having sharp, mirror-like reflections.
+Good vs. excellent depends on sharpness in the World Jewellery Confederation Pearl Guide (CIBJO, 2021). It describes good lustre as being bright but with limited sharpness. Excellent lustre is described as having sharp, mirror-like reflections.
 
 Where:
 
@@ -80,8 +80,8 @@ $$\text{sharpness} = \frac{\text{Reflection height}}{\text{Brightness gradient a
 | ---------------| ------------- | ------------- |
 | Clean | Blemishes are < 0.5% of total surface area | Design choice based on synthetic images and CIBJO categories |
 | Lightly blemished | Blemishes are > 0.5% and < 2% of total surface area | Design choice based on synthetic images and CIBJO categories |
-| Moderately blemished | Blemishes are < 2% and < 5% of total surface area | Design choice based on synthetic images and CIBJO categories |
-| Heavily blemished | Blemishes are >= 5% of total surface area | Design choice based on synthetic images and CIBJO categories |
+| Moderately blemished | Blemishes are > 2% and < 5% of total surface area | Design choice based on synthetic images and CIBJO categories |
+| Heavily blemished | Blemishes are ≥ 5% of total surface area | Design choice based on synthetic images and CIBJO categories |
 
 ### Colour
 
