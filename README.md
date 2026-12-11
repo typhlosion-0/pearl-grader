@@ -89,7 +89,7 @@ The CIBJO colour palette provides 31 named pearl colours. When the uploaded pear
 
 Where:
 
-$$\text{Colour difference} = = \sqrt{(\text{Difference in lightness})^2 + (\text{Difference in green–red})^2 + (\text{Difference in blue–yellow})^2}$$
+$$\text{Colour difference} = \sqrt{(\text{Difference in lightness})^2 + (\text{Difference in green–red})^2 + (\text{Difference in blue–yellow})^2}$$
 
 ## Synthetic Images
 
